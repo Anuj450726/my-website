@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Bohol SMP Votes</title>
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #0f172a;
+      color: white;
+    }
+    h1 {
+      margin-top: 50px;
+    }
+    .link {
+      display: block;
+      margin: 15px auto;
+      padding: 15px;
+      width: 300px;
+      background: #1e293b;
+      color: white;
+      text-decoration: none;
+      border-radius: 10px;
+      transition: 0.3s;
+    }
+    .link:hover {
+      background: #38bdf8;
+      color: black;
+    }
+  </style>
+</head>
+<body>
+
+<h1>🔥 Bohol SMP Vote Links 🔥</h1>
+
+<a class="link" href="https://minecraft-serverlist.com/server/2864" target="_blank">Vote Site 1</a>
+<a class="link" href="https://topminecraftservers.org/server/41254" target="_blank">Vote Site 2</a>
+<a class="link" href="https://minecraft-mp.com/server/345281/vote/" target="_blank">Vote Site 3</a>
+<a class="link" href="https://topg.org/minecraft-servers/server-674491#vote" target="_blank">Vote Site 4</a>
+<a class="link" href="https://www.minecraftiplist.com/server/BoholSMP-38075/vote" target="_blank">Vote Site 5</a>
+<a class="link" href="https://minecraft.buzz/vote/15720" target="_blank">Vote Site 6</a>
+<a class="link" href="https://minecraftbestservers.com/server-bohol-smp/vote" target="_blank">Vote Site 7</a>
+
+</body>
+</html>
